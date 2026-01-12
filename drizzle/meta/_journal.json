@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1768209769106,
+      "tag": "0000_flashy_crystal",
+      "breakpoints": true
+    }
+  ]
+}
