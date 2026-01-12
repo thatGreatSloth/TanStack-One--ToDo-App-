@@ -13,7 +13,7 @@ export const Route = createFileRoute('/')({
 // HTML is sent to browser
 // Client hydration
 // Loader runs again ❌
-// Browser tries to execute pg
+// Browser tries to execute pg, browsers can't run pg
 // Buffer explodes
 // Error shows in console
 //client "silently" crashes 
