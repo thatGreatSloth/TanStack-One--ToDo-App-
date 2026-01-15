@@ -15,6 +15,20 @@
       "when": 1768222062452,
       "tag": "0001_light_virginia_dare",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1768386518262,
+      "tag": "0002_adorable_overlord",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1768391914957,
+      "tag": "0003_concerned_centennial",
+      "breakpoints": true
     }
   ]
 }

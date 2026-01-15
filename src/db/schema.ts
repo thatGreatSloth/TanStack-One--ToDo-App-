@@ -1,11 +1,11 @@
 
-import { pgTable, serial, text, timestamp, boolean } from 'drizzle-orm/pg-core'
+import { pgTable, text, timestamp, boolean, uuid } from 'drizzle-orm/pg-core'
 
 export const todos = pgTable('todos', {
-  id: serial().primaryKey(),
+  id: uuid('id').primaryKey().defaultRandom(),
   title: text().notNull(),
-  createdAt: timestamp('created_at').defaultNow(),
-  isCompleted: boolean('is_completed').default(false),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+  isCompleted: boolean('is_completed').default(false).notNull(),
 })
 
 
